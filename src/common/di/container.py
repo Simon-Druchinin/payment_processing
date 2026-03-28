@@ -6,7 +6,7 @@ from dishka.integrations.fastapi import FastapiProvider
 
 from src.common.di.providers.settings import SettingsProvider
 
-logger = structlog.get_logger(__name__)
+logger: structlog.BoundLogger = structlog.get_logger(__name__)
 
 
 @cache
