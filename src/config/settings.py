@@ -1,12 +1,8 @@
-from typing import TYPE_CHECKING
-
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from src.config.db import PostgresConfig  # noqa: TC001
 from src.config.web import WebConfig
-
-if TYPE_CHECKING:
-    from src.config.db import PostgresConfig
 
 
 class AppSettings(BaseSettings):

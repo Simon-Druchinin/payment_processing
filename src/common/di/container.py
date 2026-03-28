@@ -4,7 +4,7 @@ import structlog
 from dishka import AsyncContainer, Scope, make_async_container
 from dishka.integrations.fastapi import FastapiProvider
 
-from common.di.providers.settings import SettingsProvider
+from src.common.di.providers.settings import SettingsProvider
 
 logger = structlog.get_logger(__name__)
 

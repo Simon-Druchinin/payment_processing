@@ -5,3 +5,6 @@ list:
 
 lint:
 	uv run prek --all-files
+
+server:
+	uv run python -m src
